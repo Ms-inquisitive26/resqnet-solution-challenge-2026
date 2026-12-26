@@ -121,6 +121,11 @@ Open http://localhost:5173
 - **SDG 13** — Climate Action
 - **SDG 3** — Good Health and Well-being
 
+## 👩‍💻 Team & Contribution
+
+**Project:** ResQNet — Google Solution Challenge 2026
+
+Contributed to the end-to-end development of the platform, from implementation and AI integration to real-time data synchronization and user-facing features.
 ---
 
 ## 👥 Team
