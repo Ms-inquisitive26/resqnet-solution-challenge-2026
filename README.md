@@ -121,10 +121,20 @@ Open http://localhost:5173
 - **SDG 13** — Climate Action
 - **SDG 3** — Good Health and Well-being
 
-## 👩‍💻 Team & Contribution
+## 👥 Team & Contribution
 
-**Project:** ResQNet — Google Solution Challenge 2026
+**Team:** ResQNet | Google Solution Challenge 2026
 
+**My Role: End-to-End Technical Development**
+
+Although developed as a team project, I independently handled the end-to-end technical implementation of ResQNet, bringing the platform from concept to a working application.
+
+My work covered:
+- Frontend development using React and Tailwind CSS.
+- Interactive crisis mapping with Leaflet.
+- Gemini AI integration for incident triage.
+- Firebase Firestore integration for real-time data synchronization.
+- Implementation of the platform's core features and overall functionality.
 Contributed to the end-to-end development of the platform, from implementation and AI integration to real-time data synchronization and user-facing features.
 ---
 
