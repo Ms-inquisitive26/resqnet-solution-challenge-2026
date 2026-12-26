@@ -136,6 +136,17 @@ My work covered:
 - Firebase Firestore integration for real-time data synchronization.
 - Implementation of the platform's core features and overall functionality.
 Contributed to the end-to-end development of the platform, from implementation and AI integration to real-time data synchronization and user-facing features.
+
+## 🖥️ Application Preview
+
+### Dashboard
+![ResQNet Dashboard](screenshots/dashboard.png)
+
+### Report a Crisis
+![Crisis Reporting Form](screenshots/report-crisis.png)
+
+### About ResQNet
+![About Page](screenshots/About.png)
 ---
 
 ## 👥 Team
