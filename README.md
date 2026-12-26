@@ -7,7 +7,7 @@ ResQNet is a real-time crisis coordination platform that connects citizens, firs
 ---
 
 ## 🚀 Live Demo
-[Add your Vercel deployment link here]
+https://resqnet-solution-challenge-2026.vercel.app/
 
 ## 📹 Demo Video
 [Add your 3-minute demo video link here]
